@@ -2,16 +2,6 @@
 
 return {
   {
-    "mistweaverco/kulala.nvim",
-    ft = { "http", "rest" },
-    keys = {
-      { "<leader>R", "", desc = "+Rest", ft = "http" }
-    },
-    opts = {
-      global_keymaps = true,
-    },
-  },
-  {
     "rachartier/tiny-inline-diagnostic.nvim",
     event = "VeryLazy",
     priority = 1000,
